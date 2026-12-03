@@ -1,0 +1,65 @@
+word,gold,sentence,pred_statistical,pred_transformer,pred_hybrid
+काल,time,गुप्त काल को भारत का स्वर्ण युग कहा जाता है।,time,time,time
+काल,time,शीत काल में दिन छोटे होते हैं।,death,time,time
+काल,time,आधुनिक काल में विज्ञान ने बहुत प्रगति की है।,time,time,time
+काल,time,उस काल के राजा प्रजा का ध्यान रखते थे।,time,time,time
+काल,death,तेज़ रफ़्तार ट्रक उस यात्री के लिए काल बन गया।,death,death,death
+काल,death,भयंकर बाढ़ सैकड़ों लोगों के लिए काल बनी।,death,death,death
+काल,death,काल के आगे किसी का बस नहीं चलता।,death,death,death
+काल,death,वह योद्धा शत्रुओं के लिए साक्षात् काल था।,death,death,death
+फल,fruit,माँ ने टोकरी में आम और अंगूर जैसे फल रखे।,fruit,fruit,fruit
+फल,fruit,गर्मियों में तरबूज़ एक लोकप्रिय फल है।,result,fruit,fruit
+फल,fruit,बच्चे बगीचे से फल तोड़ रहे थे।,fruit,fruit,fruit
+फल,fruit,फल वाले ने केले बीस रुपये दर्जन बेचे।,fruit,fruit,fruit
+फल,result,चुनाव का फल सुनकर समर्थक खुशी से झूम उठे।,result,result,result
+फल,result,लापरवाही का फल यह हुआ कि पूरा काम बिगड़ गया।,result,result,result
+फल,result,उसकी ईमानदारी का फल उसे पदोन्नति के रूप में मिला।,result,result,result
+फल,result,इस प्रयोग का फल वैज्ञानिकों की उम्मीद के अनुसार रहा।,result,result,result
+आम,mango,बाज़ार में इस साल आम सस्ते बिक रहे हैं।,mango,mango,mango
+आम,mango,बच्चों ने पेड़ से कच्चे आम तोड़े।,mango,mango,mango
+आम,mango,आम की गुठली को मिट्टी में बो दो।,mango,mango,mango
+आम,mango,लखनऊ का दशहरी आम पूरे देश में प्रसिद्ध है।,mango,mango,mango
+आम,common,ट्रैफ़िक जाम शहरों में आम दृश्य है।,mango,common,common
+आम,common,सरकार ने आम नागरिकों के लिए नई योजना शुरू की।,common,common,common
+आम,common,गाँवों में बिजली कटौती एक आम शिकायत है।,common,common,common
+आम,common,यह फ़ैसला आम लोगों के हित में है।,mango,common,common
+सोना,gold,सुनार ने सोने की चूड़ियाँ बनाईं।,gold,gold,gold
+सोना,gold,ओलंपिक में खिलाड़ी ने सोने का पदक जीता।,sleep,gold,gold
+सोना,gold,चोर तिजोरी से सारा सोना ले गए।,gold,sleep,gold
+सोना,gold,शुद्ध सोना चौबीस कैरेट का होता है।,gold,gold,gold
+सोना,sleep,परीक्षा की चिंता में उसे रात भर सोना नसीब नहीं हुआ।,sleep,sleep,sleep
+सोना,sleep,डॉक्टर ने कहा कि रोज़ आठ घंटे सोना ज़रूरी है।,sleep,sleep,sleep
+सोना,sleep,शोर के कारण बच्चों को सोने में परेशानी हुई।,gold,gold,gold
+सोना,sleep,थकान के बाद वह जल्दी सोने चला गया।,sleep,sleep,sleep
+उत्तर,answer,छात्र ने गणित के प्रश्न का उत्तर जल्दी खोज लिया।,answer,answer,answer
+उत्तर,answer,मुझे आपके ईमेल का उत्तर देने में देर हो गई।,answer,answer,answer
+उत्तर,answer,पहेली का उत्तर किसी को नहीं सूझा।,answer,answer,answer
+उत्तर,answer,उसने मुस्कुराकर मेरी बात का उत्तर दिया।,answer,answer,answer
+उत्तर,north,उत्तर प्रदेश भारत का सबसे अधिक जनसंख्या वाला राज्य है।,north,north,north
+उत्तर,north,ध्रुव तारा उत्तर दिशा में दिखाई देता है।,north,north,north
+उत्तर,north,गाँव के उत्तर में एक पुराना मंदिर है।,north,north,north
+उत्तर,north,बादल उत्तर की पहाड़ियों से उमड़ कर आए।,north,north,north
+हार,defeat,फ़ाइनल में मिली हार से प्रशंसक दुखी हो गए।,necklace,defeat,defeat
+हार,defeat,उसने कभी हार नहीं मानी और अंत में सफल हुआ।,defeat,defeat,defeat
+हार,defeat,विपक्षी दल की हार तय मानी जा रही थी।,defeat,defeat,defeat
+हार,defeat,लगातार तीसरी हार के बाद कोच को हटा दिया गया।,defeat,defeat,defeat
+हार,necklace,उसने अपनी पत्नी को सालगिरह पर सोने का हार दिया।,necklace,necklace,necklace
+हार,necklace,नेता जी के गले में गुलाब के फूलों का हार डाला गया।,necklace,necklace,necklace
+हार,necklace,चोरी हुआ हार पुलिस ने बरामद कर लिया।,necklace,necklace,necklace
+हार,necklace,दादी का हार कीमती पत्थरों से जड़ा था।,necklace,necklace,necklace
+पत्र,letter,उसने नौकरी के लिए आवेदन पत्र भरकर जमा किया।,letter,letter,letter
+पत्र,letter,पिताजी का पत्र पढ़कर उसकी आँखें भर आईं।,letter,letter,letter
+पत्र,letter,कंपनी ने उसे नियुक्ति पत्र सौंपा।,letter,letter,letter
+पत्र,letter,पुराने ज़माने में लोग कबूतर से पत्र भेजते थे।,leaf,letter,leaf
+पत्र,leaf,शिवलिंग पर बेल पत्र और जल अर्पित किया गया।,leaf,letter,leaf
+पत्र,leaf,कमल के पत्र पर पानी की बूँदें मोती जैसी चमकती हैं।,leaf,leaf,leaf
+पत्र,leaf,आँधी में पेड़ों के पत्र चारों ओर बिखर गए।,leaf,leaf,leaf
+पत्र,leaf,केले के पत्र पर भोजन परोसा गया।,leaf,leaf,leaf
+तीर,arrow,राम का तीर रावण की नाभि में लगा।,arrow,arrow,arrow
+तीर,arrow,योद्धा ने ज़हर बुझा तीर दुश्मन पर छोड़ा।,arrow,arrow,arrow
+तीर,arrow,निशानेबाज़ का तीर लक्ष्य से थोड़ा चूक गया।,arrow,arrow,arrow
+तीर,arrow,धनुष पर तीर चढ़ाकर उसने निशाना साधा।,arrow,arrow,arrow
+तीर,shore,सरयू के तीर पर अयोध्या नगरी बसी है।,shore,shore,shore
+तीर,shore,मछुआरे नदी के तीर पर जाल सुखा रहे थे।,shore,shore,shore
+तीर,shore,झील के तीर पर बच्चे खेल रहे थे।,arrow,shore,shore
+तीर,shore,नर्मदा के तीर पर कई घाट बने हैं।,arrow,shore,shore

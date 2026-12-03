@@ -1,0 +1,22 @@
+# Verified working set: Python 3.9, Intel (x86_64) macOS.
+# torch 2.2.2 is the last release with Intel-mac wheels and needs numpy 1.x.
+# Exact pins also stop pip's resolver from backtracking on slow connections.
+# On Apple Silicon / Linux / Colab you can relax these (e.g. newer torch).
+
+# core
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.3.3
+scikit-learn==1.6.1
+matplotlib==3.9.4
+tabulate==0.9.0
+# transformer layer
+torch==2.2.2
+transformers==4.57.6
+# notebook GUI
+ipywidgets==8.1.9
+ipykernel==6.31.0
+notebook==7.5.8
+# tests
+pytest==8.4.2
+# Streamlit / FastAPI extensions live in requirements-extras.txt

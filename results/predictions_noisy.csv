@@ -1,0 +1,17 @@
+word,gold,sentence,pred_statistical,pred_transformer,pred_hybrid
+काल,time,mughal काल ki history padh raha hu,time,time,time
+काल,death,वो ट्रक उसके लिए काल बन गया bhai,death,death,death
+फल,fruit,market se fresh फल le aao please,fruit,result,fruit
+फल,result,yaar mehnat ka फल toh milega hi,fruit,result,result
+आम,mango,summer mein आम ka juice best hai,common,mango,mango
+आम,common,ये तो आम baat hai bro,mango,mango,mango
+सोना,gold,gold rate badh gaya सोना mehnga ho gaya,gold,gold,gold
+सोना,sleep,kal exam hai jaldi सोना hai,gold,gold,gold
+उत्तर,answer,question ka उत्तर batao jaldi,answer,answer,answer
+उत्तर,north,हिमालय भारत के उत्तर मे है,north,north,north
+हार,defeat,match में team की हार हो गयी,necklace,defeat,defeat
+हार,necklace,wedding ke liye diamond हार kharida,necklace,necklace,necklace
+पत्र,letter,office ko leave ke liye पत्र bheja,leaf,letter,leaf
+पत्र,leaf,पूजा मे बेल पत्र चढाओ,leaf,letter,leaf
+तीर,arrow,arjun ne धनुष se तीर chalaya,arrow,arrow,arrow
+तीर,shore,गंगा के तीर par baith ke chai pi,shore,shore,shore
